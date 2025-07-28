@@ -1,0 +1,828 @@
+/* Reset and Base Styles - Retro Sci-Fi Monochrome */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', 'Monaco', 'Menlo', monospace;
+    line-height: 1.5;
+    color: #e0e0e0;
+    background: #0f0f0f;
+    min-height: 100vh;
+    font-size: 14px;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* Subtle Grid Background */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: 
+        linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+    background-size: 40px 40px;
+    pointer-events: none;
+    z-index: -1;
+    opacity: 0.3;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    min-height: 100vh;
+    max-width: 1600px;
+    margin: 0 auto;
+    background: rgba(15, 15, 15, 0.98);
+    border: 1px solid #333333;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    position: relative;
+}
+
+/* Sidebar Styles - Monochrome Sci-Fi */
+.sidebar {
+    background: linear-gradient(180deg, #1a1a1a 0%, #0f0f0f 100%);
+    color: #e0e0e0;
+    padding: 1.5rem;
+    overflow-y: auto;
+    border-right: 1px solid #333333;
+    position: relative;
+}
+
+.sidebar::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 1px;
+    height: 100%;
+    background: linear-gradient(
+        to bottom,
+        transparent 0%,
+        #666666 50%,
+        transparent 100%
+    );
+}
+
+.profile-section {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid #333333;
+    position: relative;
+}
+
+.profile-image {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 1rem;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid #666666;
+    background: linear-gradient(45deg, #2a2a2a, #1a1a1a);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    transition: border-color 0.3s ease;
+}
+
+.profile-image:hover {
+    border-color: #999999;
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(100%) contrast(1.1);
+}
+
+.profile-image::before {
+    content: "👤";
+    font-size: 2.5rem;
+    color: #888888;
+}
+
+.name {
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #ffffff;
+    position: relative;
+}
+
+.name::after {
+    content: '_';
+    animation: blink 1.5s infinite;
+    color: #888888;
+    margin-left: 2px;
+}
+
+@keyframes blink {
+    0%, 50% { opacity: 1; }
+    51%, 100% { opacity: 0; }
+}
+
+.title {
+    font-size: 0.9rem;
+    color: #999999;
+    margin-bottom: 0.25rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.location {
+    font-size: 0.8rem;
+    color: #777777;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+}
+
+.bio-section,
+.contact-section,
+.social-section {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #2a2a2a;
+    position: relative;
+}
+
+.bio-section h3,
+.contact-section h3,
+.social-section h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    color: #cccccc;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 0.85rem;
+    position: relative;
+}
+
+.bio-section h3::after,
+.contact-section h3::after,
+.social-section h3::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 30px;
+    height: 1px;
+    background: #666666;
+}
+
+.bio-section p {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: #aaaaaa;
+    font-family: 'Courier New', monospace;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 0.6rem;
+    font-size: 0.85rem;
+    color: #aaaaaa;
+    font-family: 'Courier New', monospace;
+    transition: all 0.3s ease;
+}
+
+.contact-item:hover {
+    color: #ffffff;
+    transform: translateX(3px);
+}
+
+.contact-item i {
+    width: 14px;
+    color: #888888;
+    font-size: 0.8rem;
+}
+
+.social-links {
+    display: flex;
+    gap: 0.75rem;
+    justify-content: center;
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid #444444;
+    border-radius: 4px;
+    color: #aaaaaa;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-size: 0.9rem;
+}
+
+.social-link:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: #666666;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.btn-download {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: #2a2a2a;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 4px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    width: 100%;
+    justify-content: center;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border: 1px solid #444444;
+}
+
+.btn-download:hover {
+    background: #3a3a3a;
+    border-color: #666666;
+    transform: translateY(-2px);
+}
+
+/* Main Content Styles - Retro Sci-Fi */
+.main-content {
+    padding: 1.5rem;
+    background: rgba(15, 15, 15, 0.8);
+    position: relative;
+}
+
+.tabs-container {
+    background: rgba(20, 20, 20, 0.9);
+    border-radius: 4px;
+    border: 1px solid #333333;
+    overflow: hidden;
+    position: relative;
+}
+
+.tabs-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #666666, transparent);
+}
+
+.tabs-header {
+    display: flex;
+    background: linear-gradient(90deg, #1a1a1a, #252525, #1a1a1a);
+    border-bottom: 1px solid #333333;
+}
+
+.tab-btn {
+    flex: 1;
+    padding: 1rem 1.2rem;
+    background: none;
+    border: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #777777;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    position: relative;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-family: 'Courier New', monospace;
+    border-right: 1px solid #2a2a2a;
+}
+
+.tab-btn:last-child {
+    border-right: none;
+}
+
+.tab-btn:hover {
+    background: rgba(255, 255, 255, 0.05);
+    color: #cccccc;
+}
+
+.tab-btn.active {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.tab-btn.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: #888888;
+}
+
+.tabs-content {
+    padding: 1.5rem;
+    background: rgba(15, 15, 15, 0.5);
+}
+
+.tab-panel {
+    display: none;
+}
+
+.tab-panel.active {
+    display: block;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.tab-panel h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: #ffffff;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    position: relative;
+}
+
+.tab-panel h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 60px;
+    height: 2px;
+    background: #666666;
+}
+
+/* Skills Tab Styles - Monochrome */
+.skills-category {
+    margin-bottom: 2rem;
+}
+
+.skills-category h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #cccccc;
+    border-left: 3px solid #666666;
+    padding-left: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 0.9rem;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1rem;
+}
+
+.skill-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1rem;
+    background: rgba(30, 30, 30, 0.8);
+    border-radius: 4px;
+    border: 1px solid #333333;
+    transition: all 0.3s ease;
+}
+
+.skill-item:hover {
+    background: rgba(40, 40, 40, 0.8);
+    border-color: #555555;
+    transform: translateY(-2px);
+}
+
+.skill-icon {
+    font-size: 2rem;
+    color: #999999;
+    min-width: 50px;
+}
+
+.skill-info {
+    flex: 1;
+}
+
+.skill-info h4 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.skill-bar {
+    width: 100%;
+    height: 6px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 3px;
+    overflow: hidden;
+    margin-bottom: 0.4rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.skill-progress {
+    height: 100%;
+    background: linear-gradient(90deg, #666666, #999999);
+    border-radius: 3px;
+    width: 0%;
+    transition: width 1s ease-in-out;
+    position: relative;
+}
+
+.skill-percentage {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #aaaaaa;
+}
+
+/* Work Tab Styles - Monochrome Gallery */
+.work-filter {
+    display: flex;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 0.4rem 1rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid #444444;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #aaaaaa;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-family: 'Courier New', monospace;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: #666666;
+    color: #ffffff;
+}
+
+.masonry-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1rem;
+    grid-auto-rows: max-content;
+}
+
+.work-item {
+    break-inside: avoid;
+    transition: all 0.3s ease;
+}
+
+.work-item.hidden {
+    display: none;
+}
+
+.work-image {
+    position: relative;
+    border-radius: 4px;
+    overflow: hidden;
+    border: 1px solid #333333;
+    transition: all 0.3s ease;
+    background: rgba(20, 20, 20, 0.8);
+}
+
+.work-image:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    border-color: #555555;
+}
+
+.work-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: all 0.3s ease;
+    filter: grayscale(100%) contrast(1.2);
+}
+
+.work-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, 
+        rgba(0, 0, 0, 0.9), 
+        rgba(40, 40, 40, 0.9)
+    );
+    color: #ffffff;
+    padding: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.work-image:hover .work-overlay {
+    opacity: 1;
+}
+
+.work-image:hover img {
+    transform: scale(1.05);
+    filter: grayscale(80%) contrast(1.3);
+}
+
+.work-overlay h4 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.work-overlay p {
+    font-size: 0.85rem;
+    line-height: 1.4;
+    margin-bottom: 0.8rem;
+    opacity: 0.9;
+}
+
+.work-links {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.work-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid #666666;
+    border-radius: 4px;
+    color: #ffffff;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-size: 0.85rem;
+}
+
+.work-link:hover {
+    background: rgba(255, 255, 255, 0.3);
+    border-color: #888888;
+}
+
+/* Certificates Tab Styles - Monochrome */
+.certificates-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 1rem;
+}
+
+.certificate-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: rgba(30, 30, 30, 0.8);
+    border-radius: 4px;
+    border: 1px solid #333333;
+    transition: all 0.3s ease;
+    border-left: 3px solid #666666;
+}
+
+.certificate-item:hover {
+    background: rgba(40, 40, 40, 0.8);
+    border-color: #555555;
+    transform: translateY(-2px);
+}
+
+.certificate-icon {
+    font-size: 2rem;
+    color: #999999;
+    min-width: 50px;
+}
+
+.certificate-info h4 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.certificate-issuer {
+    font-size: 0.85rem;
+    color: #aaaaaa;
+    margin-bottom: 0.2rem;
+    font-family: 'Courier New', monospace;
+}
+
+.certificate-date {
+    font-size: 0.8rem;
+    color: #888888;
+    margin-bottom: 0.5rem;
+}
+
+.certificate-link {
+    color: #cccccc;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.8rem;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.certificate-link:hover {
+    color: #ffffff;
+}
+
+/* Responsive Design - Retro Sci-Fi */
+@media (max-width: 1024px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+    
+    .sidebar {
+        order: 2;
+        padding: 1.2rem;
+        border-right: none;
+        border-top: 1px solid #333333;
+    }
+    
+    .main-content {
+        order: 1;
+        padding: 1.2rem;
+    }
+    
+    .profile-section {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        gap: 1rem;
+        text-align: left;
+        align-items: center;
+    }
+    
+    .profile-image {
+        margin: 0;
+        width: 80px;
+        height: 80px;
+    }
+    
+    .social-links {
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        font-size: 13px;
+    }
+    
+    .tabs-header {
+        flex-direction: column;
+    }
+    
+    .tab-btn {
+        padding: 0.8rem;
+        border-right: none;
+        border-bottom: 1px solid #2a2a2a;
+    }
+    
+    .tab-btn:last-child {
+        border-bottom: none;
+    }
+    
+    .tabs-content {
+        padding: 1.2rem;
+    }
+    
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .masonry-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .certificates-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .work-filter {
+        justify-content: center;
+    }
+    
+    .profile-section {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .profile-image {
+        margin: 0 auto 0.8rem;
+    }
+    
+    .social-links {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .sidebar {
+        padding: 1rem;
+    }
+    
+    .main-content {
+        padding: 1rem;
+    }
+    
+    .tabs-content {
+        padding: 1rem;
+    }
+    
+    .tab-panel h2 {
+        font-size: 1.5rem;
+    }
+    
+    .skill-item {
+        padding: 0.8rem;
+    }
+    
+    .certificate-item {
+        padding: 0.8rem;
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* Animation for skill bars */
+.skill-progress.animated {
+    animation: fillBar 1.5s ease-in-out forwards;
+}
+
+@keyframes fillBar {
+    from { width: 0%; }
+    to { width: var(--target-width); }
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Focus states for accessibility */
+.tab-btn:focus,
+.filter-btn:focus,
+.social-link:focus,
+.btn-download:focus {
+    outline: 2px solid #666666;
+    outline-offset: 2px;
+}
+
+/* Loading states */
+.work-image img {
+    background: #1a1a1a;
+}
+
+/* Subtle hover effects */
+.skill-item:hover .skill-icon {
+    color: #cccccc;
+    transition: color 0.3s ease;
+}
+
+.certificate-item:hover .certificate-icon {
+    color: #cccccc;
+    transition: color 0.3s ease;
+}

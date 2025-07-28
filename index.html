@@ -1,434 +1,382 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bagus Indrayana - Software Developer</title>
-  <link rel="stylesheet" href="./assets/css/styles.css">
-  <link rel="stylesheet" href="./assets/css/responsive.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Modern & Minimal</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
-
 <body>
-  <div class="loading-wrapper" id="loading">
-    <div class="bg-mobile">
-      <div class="big-slash">
-        <div class="slash"></div>
-        <div class="slash"></div>
-        <div class="slash"></div>
-        <div class="slash"></div>
-        <div class="slash"></div>
-        <div class="slash"></div>
-      </div>
+    <div class="container">
+        <!-- Left Column - Bio Information -->
+        <aside class="sidebar">
+            <div class="profile-section">
+                <div class="profile-image">
+                    <img src="assets/images/profile.jpg" alt="Profile Picture" id="profileImg">
+                </div>
+                <h1 class="name">ALEX_CYBER</h1>
+                <p class="title">CYBER_DEV.EXE</p>
+                <p class="location"><i class="fas fa-map-marker-alt"></i> SECTOR_7::JAKARTA</p>
+            </div>
+
+            <div class="bio-section">
+                <h3>SYSTEM_INFO</h3>
+                <p>Advanced neural network developer specializing in quantum computing interfaces. Expert in cybernetic enhancement protocols and digital consciousness transfer systems.</p>
+            </div>
+
+            <div class="contact-section">
+                <h3>COMM_CHANNELS</h3>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>alex.cyber@neural.net</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+62.CYBER.7890</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-globe"></i>
+                    <span>cyber.matrix.dev</span>
+                </div>
+            </div>
+
+            <div class="social-section">
+                <h3>NETWORK_LINKS</h3>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="download-section">
+                <a href="#" class="btn-download">
+                    <i class="fas fa-download"></i>
+                    Download_CV.exe
+                </a>
+            </div>
+        </aside>
+
+        <!-- Right Column - Tabs Content -->
+        <main class="main-content">
+            <div class="tabs-container">
+                <div class="tabs-header">
+                    <button class="tab-btn active" data-tab="skills">
+                        <i class="fas fa-code"></i>
+                        Skills
+                    </button>
+                    <button class="tab-btn" data-tab="work">
+                        <i class="fas fa-briefcase"></i>
+                        Work
+                    </button>
+                    <button class="tab-btn" data-tab="certificates">
+                        <i class="fas fa-certificate"></i>
+                        Certificates
+                    </button>
+                </div>
+
+                <div class="tabs-content">
+                    <!-- Skills Tab -->
+                    <div class="tab-panel active" id="skills">
+                        <h2>NEURAL_SKILLS</h2>
+                        
+                        <div class="skills-category">
+                            <h3>Frontend Development</h3>
+                            <div class="skills-grid">
+                                <div class="skill-item">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-html5"></i>
+                                    </div>
+                                    <div class="skill-info">
+                                        <h4>HTML5</h4>
+                                        <div class="skill-bar">
+                                            <div class="skill-progress" data-width="95"></div>
+                                        </div>
+                                        <span class="skill-percentage">95%</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="skill-item">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-css3-alt"></i>
+                                    </div>
+                                    <div class="skill-info">
+                                        <h4>CSS3</h4>
+                                        <div class="skill-bar">
+                                            <div class="skill-progress" data-width="90"></div>
+                                        </div>
+                                        <span class="skill-percentage">90%</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="skill-item">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-js-square"></i>
+                                    </div>
+                                    <div class="skill-info">
+                                        <h4>JavaScript</h4>
+                                        <div class="skill-bar">
+                                            <div class="skill-progress" data-width="88"></div>
+                                        </div>
+                                        <span class="skill-percentage">88%</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="skill-item">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-react"></i>
+                                    </div>
+                                    <div class="skill-info">
+                                        <h4>React</h4>
+                                        <div class="skill-bar">
+                                            <div class="skill-progress" data-width="85"></div>
+                                        </div>
+                                        <span class="skill-percentage">85%</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="skills-category">
+                            <h3>Backend Development</h3>
+                            <div class="skills-grid">
+                                <div class="skill-item">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-node-js"></i>
+                                    </div>
+                                    <div class="skill-info">
+                                        <h4>Node.js</h4>
+                                        <div class="skill-bar">
+                                            <div class="skill-progress" data-width="80"></div>
+                                        </div>
+                                        <span class="skill-percentage">80%</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="skill-item">
+                                    <div class="skill-icon">
+                                        <i class="fas fa-database"></i>
+                                    </div>
+                                    <div class="skill-info">
+                                        <h4>MongoDB</h4>
+                                        <div class="skill-bar">
+                                            <div class="skill-progress" data-width="75"></div>
+                                        </div>
+                                        <span class="skill-percentage">75%</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="skill-item">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-php"></i>
+                                    </div>
+                                    <div class="skill-info">
+                                        <h4>PHP</h4>
+                                        <div class="skill-bar">
+                                            <div class="skill-progress" data-width="78"></div>
+                                        </div>
+                                        <span class="skill-percentage">78%</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="skill-item">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-python"></i>
+                                    </div>
+                                    <div class="skill-info">
+                                        <h4>Python</h4>
+                                        <div class="skill-bar">
+                                            <div class="skill-progress" data-width="70"></div>
+                                        </div>
+                                        <span class="skill-percentage">70%</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Work Tab -->
+                    <div class="tab-panel" id="work">
+                        <h2>CYBER_PROJECTS</h2>
+                        <div class="work-filter">
+                            <button class="filter-btn active" data-filter="all">All</button>
+                            <button class="filter-btn" data-filter="web">Web App</button>
+                            <button class="filter-btn" data-filter="mobile">Mobile</button>
+                            <button class="filter-btn" data-filter="design">Design</button>
+                        </div>
+                        
+                        <div class="masonry-grid" id="workGrid">
+                            <div class="work-item" data-category="web">
+                                <div class="work-image">
+                                    <img src="https://via.placeholder.com/300x200/667eea/ffffff?text=E-Commerce+Platform" alt="E-Commerce Platform">
+                                    <div class="work-overlay">
+                                        <h4>E-Commerce Platform</h4>
+                                        <p>Full-stack e-commerce solution with React and Node.js</p>
+                                        <div class="work-links">
+                                            <a href="#" class="work-link"><i class="fas fa-external-link-alt"></i></a>
+                                            <a href="#" class="work-link"><i class="fab fa-github"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="work-item" data-category="mobile">
+                                <div class="work-image">
+                                    <img src="https://via.placeholder.com/300x300/f093fb/ffffff?text=Task+Manager+App" alt="Task Manager App">
+                                    <div class="work-overlay">
+                                        <h4>Task Manager App</h4>
+                                        <p>React Native mobile app for task management</p>
+                                        <div class="work-links">
+                                            <a href="#" class="work-link"><i class="fas fa-external-link-alt"></i></a>
+                                            <a href="#" class="work-link"><i class="fab fa-github"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="work-item" data-category="web">
+                                <div class="work-image">
+                                    <img src="https://via.placeholder.com/300x250/4facfe/ffffff?text=Portfolio+Website" alt="Portfolio Website">
+                                    <div class="work-overlay">
+                                        <h4>Portfolio Website</h4>
+                                        <p>Responsive portfolio website with modern design</p>
+                                        <div class="work-links">
+                                            <a href="#" class="work-link"><i class="fas fa-external-link-alt"></i></a>
+                                            <a href="#" class="work-link"><i class="fab fa-github"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="work-item" data-category="design">
+                                <div class="work-image">
+                                    <img src="https://via.placeholder.com/300x180/00d2ff/ffffff?text=UI+Design+System" alt="UI Design System">
+                                    <div class="work-overlay">
+                                        <h4>UI Design System</h4>
+                                        <p>Complete design system for modern web applications</p>
+                                        <div class="work-links">
+                                            <a href="#" class="work-link"><i class="fas fa-external-link-alt"></i></a>
+                                            <a href="#" class="work-link"><i class="fab fa-figma"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="work-item" data-category="web">
+                                <div class="work-image">
+                                    <img src="https://via.placeholder.com/300x220/ff9a9e/ffffff?text=Dashboard+Analytics" alt="Dashboard Analytics">
+                                    <div class="work-overlay">
+                                        <h4>Dashboard Analytics</h4>
+                                        <p>Real-time analytics dashboard with charts and data visualization</p>
+                                        <div class="work-links">
+                                            <a href="#" class="work-link"><i class="fas fa-external-link-alt"></i></a>
+                                            <a href="#" class="work-link"><i class="fab fa-github"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="work-item" data-category="mobile">
+                                <div class="work-image">
+                                    <img src="https://via.placeholder.com/300x280/a8edea/ffffff?text=Weather+App" alt="Weather App">
+                                    <div class="work-overlay">
+                                        <h4>Weather App</h4>
+                                        <p>Beautiful weather app with location-based forecasts</p>
+                                        <div class="work-links">
+                                            <a href="#" class="work-link"><i class="fas fa-external-link-alt"></i></a>
+                                            <a href="#" class="work-link"><i class="fab fa-github"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Certificates Tab -->
+                    <div class="tab-panel" id="certificates">
+                        <h2>DIGITAL_CERTIFICATES</h2>
+                        <div class="certificates-grid">
+                            <div class="certificate-item">
+                                <div class="certificate-icon">
+                                    <i class="fas fa-award"></i>
+                                </div>
+                                <div class="certificate-info">
+                                    <h4>AWS Certified Developer</h4>
+                                    <p class="certificate-issuer">Amazon Web Services</p>
+                                    <p class="certificate-date">2023</p>
+                                    <a href="#" class="certificate-link">View Certificate</a>
+                                </div>
+                            </div>
+                            
+                            <div class="certificate-item">
+                                <div class="certificate-icon">
+                                    <i class="fas fa-medal"></i>
+                                </div>
+                                <div class="certificate-info">
+                                    <h4>Google Cloud Professional</h4>
+                                    <p class="certificate-issuer">Google Cloud Platform</p>
+                                    <p class="certificate-date">2023</p>
+                                    <a href="#" class="certificate-link">View Certificate</a>
+                                </div>
+                            </div>
+                            
+                            <div class="certificate-item">
+                                <div class="certificate-icon">
+                                    <i class="fas fa-trophy"></i>
+                                </div>
+                                <div class="certificate-info">
+                                    <h4>React Developer Certification</h4>
+                                    <p class="certificate-issuer">Meta (Facebook)</p>
+                                    <p class="certificate-date">2022</p>
+                                    <a href="#" class="certificate-link">View Certificate</a>
+                                </div>
+                            </div>
+                            
+                            <div class="certificate-item">
+                                <div class="certificate-icon">
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <div class="certificate-info">
+                                    <h4>Full Stack Web Development</h4>
+                                    <p class="certificate-issuer">freeCodeCamp</p>
+                                    <p class="certificate-date">2022</p>
+                                    <a href="#" class="certificate-link">View Certificate</a>
+                                </div>
+                            </div>
+                            
+                            <div class="certificate-item">
+                                <div class="certificate-icon">
+                                    <i class="fas fa-graduation-cap"></i>
+                                </div>
+                                <div class="certificate-info">
+                                    <h4>JavaScript Algorithms and Data Structures</h4>
+                                    <p class="certificate-issuer">freeCodeCamp</p>
+                                    <p class="certificate-date">2021</p>
+                                    <a href="#" class="certificate-link">View Certificate</a>
+                                </div>
+                            </div>
+                            
+                            <div class="certificate-item">
+                                <div class="certificate-icon">
+                                    <i class="fas fa-code"></i>
+                                </div>
+                                <div class="certificate-info">
+                                    <h4>MongoDB Developer Certification</h4>
+                                    <p class="certificate-issuer">MongoDB University</p>
+                                    <p class="certificate-date">2021</p>
+                                    <a href="#" class="certificate-link">View Certificate</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
     </div>
-    <div class="loading-text" animasi-tulisan="LOADING"></div>
-    <div class="loading-animation">
 
-      <div class="box-left"></div>
-      <div class="box-right"></div>
-      <div class="morse-left">
-
-        <div class="dot hide-lg hide-xl"></div>
-        <div class="dot hide-lg  hide-xl"></div>
-        <div class="dash hide-lg  hide-xl"></div>
-        <div class="dot hide-lg  hide-xl"></div>
-        <div class="dot hide-lg  hide-xl"></div>
-        <div class="dash hide-lg  hide-xl"></div>
-        <div class="dash hide-lg"></div>
-        <div class="dash hide-lg"></div>
-        <div class="dot hide-lg"></div>
-        <div class="dash hide-lg"></div>
-        <div class="dash hide-lg"></div>
-        <div class="dot hide-lg"></div>
-        <div class="dot hide-lg"></div>
-        <div class="dot hide-md"></div>
-        <div class="dash hide-md"></div>
-        <div class="dot hide-md"></div>
-        <div class="dash hide-md"></div>
-        <div class="dot hide-md"></div>
-        <div class="dot hide-md"></div>
-
-        <div class="slash"></div>
-        <div class="slash"></div>
-        <div class="slash"></div>
-        <div class="slash"></div>
-        <div class="slash"></div>
-        <div class="slash"></div>
-        <div class="slash"></div>
-        <div class="slash"></div>
-
-
-      </div>
-      <div class="morse-right">
-
-
-        <div class="dot hide-lg hide-xl"></div>
-        <div class="dot hide-lg  hide-xl"></div>
-        <div class="dash hide-lg  hide-xl"></div>
-        <div class="dot hide-lg  hide-xl"></div>
-        <div class="dot hide-lg  hide-xl"></div>
-        <div class="dash hide-lg  hide-xl"></div>
-        <div class="dash hide-lg"></div>
-        <div class="dash hide-lg"></div>
-        <div class="dot hide-lg"></div>
-        <div class="dash hide-lg"></div>
-        <div class="dash hide-lg"></div>
-        <div class="dot hide-lg"></div>
-        <div class="dot hide-lg"></div>
-        <div class="dot hide-md"></div>
-        <div class="dash hide-md"></div>
-        <div class="dot hide-md"></div>
-        <div class="dash hide-md"></div>
-        <div class="dot hide-md"></div>
-        <div class="dot hide-md"></div>
-
-        <div class="slash"></div>
-        <div class="slash"></div>
-        <div class="slash"></div>
-        <div class="slash"></div>
-        <div class="slash"></div>
-        <div class="slash"></div>
-        <div class="slash"></div>
-        <div class="slash"></div>
-
-      </div>
-      <div class="section-rigth">
-        <div class="path cancel-path"></div>
-        <div class="path triangle-path"></div>
-        <div class="bar-small"></div>
-        <div class="path triangle-path" style="transform: rotateZ(180deg);"></div>
-        <div class="bar-medium"></div>
-        <div class="path cancel-path"></div>
-        <div class="bar-medium hide-lg"></div>
-        <div class="path circle-path hide-lg"></div>
-        <div class="path triangle-path hide-lg" style="transform: rotateZ(180deg);"></div>
-      </div>
-      <div class="section-left">
-        <div class="path triangle-path"></div>
-        <div class="path circle-path"></div>
-
-        <div class="bar-small"></div>
-        <div class="path triangle-path" style="transform: rotateZ(180deg);"></div>
-        <div class="bar-medium "></div>
-        <div class="path triangle-path hide-lg"></div>
-        <div class="path cancel-path hide-lg"></div>
-        <div class="bar-medium hide-lg"></div>
-
-        <div class="path cancel-path"></div>
-
-      </div>
-    </div>
-
-  </div>
-  <div id="mouse-tooltip"></div>
-  <ul class="side-nav" id="menu">
-    <li data-page="#page1" tooltip="HOME" class="active"><a href="#"><span></span></a></li>
-    <li data-page="#page2" tooltip="PROFILE"><a href="#"><span></span></a></li>
-    <li data-page="#page3" tooltip="PROJECT"><a href="#"><span></span></a></li>
-    <li data-page="#page4" tooltip="SKILL"><a href="#"><span></span></a></li>
-    <li data-page="#page5" tooltip="CONTACT"><a href="#"><span></span></a></li>
-  </ul>
-
-
-
-  <div id="full-page">
-    <section class="active" id="page1">
-      <div class="bg-animasi">
-        <p class="text" style="left: 10%;bottom: 10%;"></p>
-        <p class="text" style="right: 10%;top: 10%;"></p>
-        <div class="anim-1" style="top: 20%;">
-          <div class="cancel-path"></div>
-        </div>
-
-        <div class="anim-2" style="bottom: 30%;">
-          <div class="triangle-path"></div>
-        </div>
-
-        <div class="barcode">
-          <div class="big-slash">
-            <div class="slash"></div>
-            <div class="slash"></div>
-            <div class="slash"></div>
-            <div class="slash"></div>
-            <div class="slash"></div>
-            <div class="slash"></div>
-          </div>
-        </div>
-
-        <div class="jajar-genjang"></div>
-
-        <div class="circle">
-          <span></span>
-        </div>
-
-        <div class="anim-3">
-          <div class="cancel-path"></div>
-        </div>
-      </div>
-      <div class="container">
-        <h2 animasi-tulisan="WELCOME TO MY WEBSITE"></h2>
-        <div class="mouse">
-          <div class="mouse-shape">
-            <div class="mouse-animation"></div>
-          </div>
-          <div class="mouse-msg" animasi-tulisan="KEEP SCROLL"></div>
-        </div>
-      </div>
-    </section>
-    <section id="page2">
-
-      <div class="container">
-        <h4>PERSONAL INFORMATION</h4>
-
-        <div class="border-shape">
-          <div class="content-shape">
-            <div class="row biodata">
-              <div class="col-4">
-                <div class="lds-dual-ring"></div>
-                <div class="image-glitch">
-                  <div class="image-distortion" id="base" style="background-image: url('./assets/images/image.jpg');">
-                  </div>
-                  <div class="image-distortion" id="red" style="background-image: url('./assets/images/image.jpg');">
-                  </div>
-                  <div class="image-distortion" id="cyan" style="background-image: url('./assets/images/image.jpg');">
-                  </div>
-                  <div class="image-distortion" id="transparent"
-                    style="background-image: url('./assets/images/image.jpg');"></div>
-                </div>
-              </div>
-              <div class="col-8">
-                <div class="box">
-                  <ul>
-                    <li>
-                      NAME : <span animasi-tulisan="BAGUS INDRAYANA">..........</span>
-                    </li>
-                    <li>
-                      BORN : <span animasi-tulisan="GROBOGAN, 15 MAY 2001">.........</span>
-                    </li>
-                    <li>
-                      ADDRESS : <span animasi-tulisan="SAMARINDA, EAST KALIMANTAN">.........</span>
-                    </li>
-
-                  </ul>
-                </div>
-                <div class="box">
-                  <h4>STATUS</h4>
-                  <div class="stripes">
-                    <div class="stripes-bg">
-
-                    </div>
-                    <span class="status" animasi-tulisan="STUDENT"></span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-    <section id="page3">
-      <div class="container">
-        <h4>PROJECT & WORK</h4>
-        <div class="border-shape">
-          <div class="content-shape">
-            <div class="row project">
-              <div class="col-2">
-                <ul class="folder-list">
-                  <li data-target="#project-web" class="selected">
-                    <div class="folder-parent">
-                      <div class="folder">
-                        <div class="folder__back">
-                          <div class="paper"></div>
-                          <div class="paper"></div>
-                          <div class="paper"></div>
-                          <div class="folder__front"></div>
-                          <div class="folder__front right"></div>
-                        </div>
-                      </div>
-                      <span>WEB</span>
-                    </div>
-
-                  </li>
-                  <li data-target="#project-mobile">
-                    <div class="folder-parent">
-                      <div class="folder">
-                        <div class="folder__back">
-                          <div class="paper"></div>
-                          <div class="paper"></div>
-                          <div class="paper"></div>
-                          <div class="folder__front"></div>
-                          <div class="folder__front right"></div>
-                        </div>
-                      </div>
-                      <span>MOBILE</span>
-                    </div>
-                  </li>
-                  <li data-target="#project-game">
-                    <div class="folder-parent">
-                      <div class="folder">
-                        <div class="folder__back">
-                          <div class="paper"></div>
-                          <div class="paper"></div>
-                          <div class="paper"></div>
-                          <div class="folder__front"></div>
-                          <div class="folder__front right"></div>
-                        </div>
-                      </div>
-                      <span>GAME</span>
-                    </div>
-                  </li>
-                  <li data-target="#project-library">
-                    <div class="folder-parent">
-                      <div class="folder">
-                        <div class="folder__back">
-                          <div class="paper"></div>
-                          <div class="paper"></div>
-                          <div class="paper"></div>
-                          <div class="folder__front"></div>
-                          <div class="folder__front right"></div>
-                        </div>
-                      </div>
-                      <span>LIBRARY</span>
-                    </div>
-                  </li>
-                </ul>
-              </div>
-              <div class="col-10">
-                <div class="box">
-                  <div class="loading-bar">
-                    <div class="loading-bg">
-                      <div class="loading-fill"></div>
-                    </div>
-                  </div>
-                  <div class="box-content" id="project-web">
-                    <img class="list-item" src="./assets/images/web_isometric.png" tooltip="ISOMETRIC WEB DESIGN" onclick="openModalImage(this)" alt="Website Dengan Desain Isomteric 3D"/>
-             
-                    <img class="list-item" src="./assets/images/laravel_maps_demo.png" tooltip="LARAVEL MAPS DEMO" onclick="openModalImage(this)" alt="Website Demo Untuk Library Laravel Maps"/>
-                  
-                    <img class="list-item" src="./assets/images/kasir.png" tooltip="KASIR" onclick="openModalImage(this)" alt="Aplikasi Kasir & Inventory"/>
-                    <img class="list-item" src="./assets/images/peta.png" tooltip="PETA" onclick="openModalImage(this)" alt="Website Untuk Memetakan Lokasi"/>
-                    <img class="list-item" src="./assets/images/absensi.png" tooltip="ABSENSI" onclick="openModalImage(this)" alt="Aplikasi Absesi Karyawan Berbasis GPS"/>
-                    <img class="list-item" src="./assets/images/prediksi_kemiskinan.png" tooltip="PREDIKSI KEMISKINAN" onclick="openModalImage(this)" alt="Prediksi Jumlah Penduduk Miskin Dengan Metode Double Exponential Smoothing"/>
-                  
-
-                  </div>
-                  <div class="box-content" id="project-mobile">
-                    <img class="list-item" src="./assets/images/notes_lite.png" tooltip="NOTES LITE" onclick="openModalImage(this)" alt="Aplikasi Note Sederhana Dibuat Dengan Flutter"/>
-                    
-                  </div>
-                  <div class="box-content" id="project-game">
-                    <img class="list-item" src="./assets/images/escape_labyrinth.webp" tooltip="ESCAPE LABYRINTH" onclick="openModalImage(this)" alt="Game Horor Sederhana Dibuat Dengan Unity3D"/>
-
-                    <img class="list-item" src="./assets/images/box_dungeon.webp" tooltip="BOX DUNGEON" onclick="openModalImage(this)" alt="Game Dungeon Crawler Sederhana Dibuat Dengan Unity3D"/>
-                    
-                  </div>
-                  <div class="box-content" id="project-library">
-                    <a href="https://github.com/bagusindrayana/laravel-maps" target="_blank" class="list-item"
-                      tooltip="LARAVEL MAPS">
-                      LARAVEL MAPS
-                    </a>
-                    <a href="https://github.com/bagusindrayana/laravel-coordinate" target="_blank" class="list-item"
-                      tooltip="LARAVEL COORDINATE">
-                      LARAVEL COORDINATE
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section id="page4">
-      <div class="bg-animasi">
-        <p class="text" style="left: 10%;bottom: 1%;"></p>
-        <p class="text" style="right: 10%;top: 1%;"></p>
-
-
-
-
-        <div class="circle">
-          <span></span>
-        </div>
-
-        <div class="anim-3">
-          <div class="cancel-path"></div>
-        </div>
-      </div>
-      <div class="container">
-        <h4>SKILL</h4>
-        <div class="border-shape">
-          <div class="content-shape">
-            <div class="row skill">
-              <div class="col-6">
-                <ul>
-                  <li animasi-tulisan="HTML"></li>
-                  <li animasi-tulisan="CSS"></li>
-                  <li animasi-tulisan="JS"></li>
-                </ul>
-              </div>
-              <div class="col-6">
-                <ul>
-                  <li animasi-tulisan="PHP"></li>
-                  <li animasi-tulisan="LARAVEL"></li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section id="page5">
-      <div class="bg-animasi">
-        <p class="text" style="left: 10%;bottom: 1%;"></p>
-        <p class="text" style="right: 10%;top: 1%;"></p>
-
-
-
-
-        <div class="circle">
-          <span></span>
-        </div>
-
-        <div class="anim-3">
-          <div class="cancel-path"></div>
-        </div>
-      </div>
-      <div class="container">
-        <h4>CONTACT</h4>
-        <div class="border-shape">
-          <div class="content-shape">
-            <div class="row contact">
-              <div class="col-6">
-                <ul>
-                  <li animasi-tulisan="WHATSAPP"><a href="https://wa.me/6281545419859"></a></li>
-                  <li animasi-tulisan="EMAIL"><a href="mailto:bagusindrayanaindo@gmail.com"></a></li>
-                </ul>
-              </div>
-              <div class="col-6">
-                <ul>
-                  <li animasi-tulisan="FACEBOOK"><a href="https://web.facebook.com/people/Good/100011408296738/"></a>
-                  </li>
-                  <li animasi-tulisan="INSTAGRAM"><a href="https://www.instagram.com/bagusindrayana"></a></li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-  </div>
-
-  <div id="myModal" class="modal">
-    <img class="modal-content" id="img01">
-    <div id="caption"></div>
-  </div>
-
-  <script src="./assets/js/scrollpage.js"></script>
-  <script src="./assets/js/scripts.js"></script>
+    <script src="assets/js/script.js"></script>
 </body>
-
 </html>
