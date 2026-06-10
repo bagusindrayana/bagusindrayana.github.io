@@ -109,15 +109,15 @@ function renderProfile() {
     // Update stats
     if (profile.stats) {
         if(profile.stats.projects){
-            statItems[0].innerHTML = `<span class="stat-label">Proyek</span><span class="stat-value">${profile.stats.projects}</span>`;
+            statItems[0].innerHTML = `<span class="stat-label">Projects</span><span class="stat-value">${profile.stats.projects}</span>`;
         }
         
         if(profile.stats.clients){
-            statItems[1].innerHTML = `<span class="stat-label">Klien</span><span class="stat-value">${profile.stats.clients}</span>`;
+            statItems[1].innerHTML = `<span class="stat-label">Client</span><span class="stat-value">${profile.stats.clients}</span>`;
         }
 
         if(profile.stats.years){
-            statItems[2].innerHTML = `<span class="stat-label">Tahun</span><span class="stat-value">${profile.stats.years}</span>`;
+            statItems[2].innerHTML = `<span class="stat-label">Years</span><span class="stat-value">${profile.stats.years}</span>`;
         }
         
     }
