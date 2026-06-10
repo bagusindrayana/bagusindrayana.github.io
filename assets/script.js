@@ -107,9 +107,20 @@ function renderProfile() {
     profileBio.textContent = profile.bio;
 
     // Update stats
-    statItems[0].innerHTML = `<span class="stat-label">Proyek</span><span class="stat-value">${profile.stats.projects}</span>`;
-    statItems[1].innerHTML = `<span class="stat-label">Klien</span><span class="stat-value">${profile.stats.clients}</span>`;
-    statItems[2].innerHTML = `<span class="stat-label">Tahun</span><span class="stat-value">${profile.stats.years}</span>`;
+    if (profile.stats) {
+        if(profile.stats.projects){
+            statItems[0].innerHTML = `<span class="stat-label">Proyek</span><span class="stat-value">${profile.stats.projects}</span>`;
+        }
+        
+        if(profile.stats.clients){
+            statItems[1].innerHTML = `<span class="stat-label">Klien</span><span class="stat-value">${profile.stats.clients}</span>`;
+        }
+
+        if(profile.stats.years){
+            statItems[2].innerHTML = `<span class="stat-label">Tahun</span><span class="stat-value">${profile.stats.years}</span>`;
+        }
+        
+    }
 
     // Render links
     profileLinks.innerHTML = '';
