@@ -30,7 +30,7 @@ function renderSidebar() {
         if (cat.type && cat.type !== currentType) {
             currentType = cat.type;
             const heading = document.createElement('h3');
-            heading.textContent = currentType === 'kategori' ? 'Kategori' : 'Tipe';
+            heading.textContent = currentType === 'kategori' ? 'Category' : 'Type';
             sidebarLeft.appendChild(heading);
         }
 
