@@ -1,0 +1,99 @@
+{
+  "profile": {
+    "name": "Bagus Indrayana",
+    "title": "Full Stack Developer",
+    "avatar": "https://placehold.co/160x160/2d5016/ffffff?text=BI",
+    "bio": "Saya adalah developer full stack dengan pengalaman dalam menciptakan aplikasi web yang efisien dan skalabel. Fokus pada pengembangan backend dan frontend dengan teknologi terkini.",
+    "stats": {
+      "years": "7+"
+    },
+    "links": [
+      { "label": "- LinkedIn", "url": "https://www.linkedin.com/in/bagus-indrayana/" },
+      { "label": "- Twitter", "url": "https://x.com/bagusindrayana_" },
+      { "label": "- Instagram", "url": "https://www.instagram.com/bagusindrayana" },
+      { "label": "- Email", "url": "mailto:bagusindrayana@outlook.com" },
+      { "label": "- GitHub", "url": "https://github.com/bagusindrayana" }
+    ]
+  },
+  "categories": [
+    { "id": "all", "label": "All Projects" },
+    { "id": "web", "label": "Web App", "type": "kategori" },
+    { "id": "mobile", "label": "Mobile App", "type": "kategori" },
+    { "id": "desktop", "label": "Desktop App", "type": "kategori" },
+    { "id": "logo", "label": "Logo", "type": "kategori" },
+    { "id": "poster", "label": "Poster", "type": "kategori" },
+    { "id": "3d", "label": "3D Render", "type": "kategori" }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Earthquake Map",
+      "category": "web",
+      "image": "/assets/images/ews-1.png",
+      "section": "Web App"
+    },
+    {
+      "id": 2,
+      "title": "Earthquake Station Status",
+      "category": "web",
+      "image": "/assets/images/ews-2.png",
+      "section": "Web App"
+    },
+    {
+      "id": 3,
+      "title": "Seismic Activity Dashboard",
+      "category": "web",
+      "image": "/assets/images/ews-3.png",
+      "section": "Web App"
+    },
+    {
+      "id": 4,
+      "title": "GulungTikar - List of Dead Startups",
+      "category": "web",
+      "image": "/assets/images/gulungtikar.png",
+      "section": "Web App"
+    },
+    {
+      "id": 5,
+      "title": "VideoBarber - Video Trimming App",
+      "category": "web",
+      "image": "/assets/images/videobarber.png",
+      "section": "Web App"
+    },
+    {
+      "id": 6,
+      "title": "hashire.my.id - Indonesian Racing Horse Database",
+      "category": "web",
+      "image": "/assets/images/hashire.png",
+      "section": "Web App"
+    },
+    {
+      "id": 7,
+      "title": "RoastWaifu - Roasting Waifu App with AI",
+      "category": "web",
+      "image": "/assets/images/roastwaifu.png",
+      "section": "Web App"
+    },
+    {
+      "id": 8,
+      "title": "NoirPic - File & Grain Photo Filter App",
+      "category": "mobile",
+      "image": "/assets/images/noirpic.png",
+      "section": "Mobile App"
+    },
+    {
+      "id": 9,
+      "title": "TheoTown Plugin Maker",
+      "category": "mobile",
+      "image": "/assets/images/theotown.png",
+      "section": "Mobile App"
+    },
+    {
+      "id": 10,
+      "title": "FloatyMo - Gif Overlay App",
+      "category": "mobile",
+      "image": "/assets/images/floatymo.png",
+      "section": "Mobile App"
+    }
+  ]
+}
