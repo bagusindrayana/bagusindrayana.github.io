@@ -78,7 +78,7 @@ function renderPortfolio() {
             item.className = 'portfolio-item';
             item.setAttribute('data-category', project.category);
             item.innerHTML = `
-                <div class="portfolio-image"><img src="${project.image}" alt="${project.title}" style="width: 100%; height: 100%; object-fit: cover;"></div>
+                <div class="portfolio-image"><img src="${project.image}" alt="${project.title}" style="width: 100%; height: 100%;"></div>
                 <div class="portfolio-info">
                     <div class="portfolio-title">${project.title}</div>
                     <div class="portfolio-category">${project.category.toUpperCase()}</div>

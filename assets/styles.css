@@ -170,6 +170,18 @@ header {
     overflow: hidden;
 }
 
+.portfolio-image img {
+    
+    object-fit: cover;
+    filter: grayscale(100%);
+    transition: filter 0.3s ease, object-fit 0.3s ease;
+}
+
+.portfolio-image:hover img {
+    filter: grayscale(0%);
+    object-fit: contain;
+}
+
 .portfolio-info {
     padding: 0.4rem;
 }
@@ -207,6 +219,15 @@ header {
     border: 1px solid #ddd;
     overflow: hidden;
     margin-bottom: 0.5rem;
+}
+
+.profile-avatar img {
+    filter: grayscale(100%);
+    transition: filter 0.3s ease;
+}
+
+.profile-avatar:hover img {
+    filter: grayscale(0%);
 }
 
 .profile-name {
