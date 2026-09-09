@@ -13,10 +13,71 @@ async function loadData() {
 
 // Initialize app after data is loaded
 function initializeApp() {
+    setupPortfolioModal();
     renderSidebar();
     renderPortfolio();
     setupFilters();
     renderProfile();
+}
+
+function setupPortfolioModal() {
+    const modal = document.querySelector('#portfolio-modal') || (() => {
+        const newModal = document.createElement('div');
+        newModal.id = 'portfolio-modal';
+        newModal.className = 'portfolio-modal hidden';
+        newModal.setAttribute('aria-hidden', 'true');
+        newModal.innerHTML = `
+            <div class="portfolio-modal-backdrop"></div>
+            <div class="portfolio-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="portfolio-modal-title">
+                <button type="button" class="portfolio-modal-close" aria-label="Close popup">×</button>
+                <div class="portfolio-modal-image">
+                    <img src="" alt="">
+                </div>
+                <div class="portfolio-modal-body">
+                    <div class="portfolio-modal-category"></div>
+                    <h3 id="portfolio-modal-title"></h3>
+                </div>
+            </div>
+        `;
+        document.body.appendChild(newModal);
+        return newModal;
+    })();
+
+    modal.querySelector('.portfolio-modal-backdrop').addEventListener('click', closePortfolioModal);
+    modal.querySelector('.portfolio-modal-close').addEventListener('click', closePortfolioModal);
+
+    document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && !modal.classList.contains('hidden')) {
+            closePortfolioModal();
+        }
+    });
+}
+
+function openPortfolioModal(project) {
+    const modal = document.querySelector('#portfolio-modal');
+    if (!modal) return;
+
+    const img = modal.querySelector('.portfolio-modal-image img');
+    const title = modal.querySelector('#portfolio-modal-title');
+    const category = modal.querySelector('.portfolio-modal-category');
+
+    img.src = project.image;
+    img.alt = project.title;
+    title.textContent = project.title;
+    category.textContent = project.category.toUpperCase();
+
+    modal.classList.remove('hidden');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('modal-open');
+}
+
+function closePortfolioModal() {
+    const modal = document.querySelector('#portfolio-modal');
+    if (!modal) return;
+
+    modal.classList.add('hidden');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('modal-open');
 }
 
 // Render sidebar navigation
@@ -77,6 +138,9 @@ function renderPortfolio() {
             const item = document.createElement('div');
             item.className = 'portfolio-item';
             item.setAttribute('data-category', project.category);
+            item.setAttribute('tabindex', '0');
+            item.setAttribute('role', 'button');
+            item.setAttribute('aria-label', `Open ${project.title}`);
             item.innerHTML = `
                 <div class="portfolio-image"><img src="${project.image}" alt="${project.title}" style="width: 100%; height: 100%;"></div>
                 <div class="portfolio-info">
@@ -84,6 +148,15 @@ function renderPortfolio() {
                     <div class="portfolio-category">${project.category.toUpperCase()}</div>
                 </div>
             `;
+
+            item.addEventListener('click', () => openPortfolioModal(project));
+            item.addEventListener('keydown', (event) => {
+                if (event.key === 'Enter' || event.key === ' ') {
+                    event.preventDefault();
+                    openPortfolioModal(project);
+                }
+            });
+
             grid.appendChild(item);
         });
 
