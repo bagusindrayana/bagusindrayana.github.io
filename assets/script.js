@@ -60,11 +60,21 @@ function openPortfolioModal(project) {
     const img = modal.querySelector('.portfolio-modal-image img');
     const title = modal.querySelector('#portfolio-modal-title');
     const category = modal.querySelector('.portfolio-modal-category');
+    const projectLink = modal.querySelector('.portfolio-modal-link');
 
     img.src = project.image;
     img.alt = project.title;
     title.textContent = project.title;
     category.textContent = project.category.toUpperCase();
+
+    if (project.link) {
+        projectLink.href = project.link;
+        projectLink.classList.remove('hidden');
+        projectLink.setAttribute('aria-label', `Open project ${project.title}`);
+    } else {
+        projectLink.classList.add('hidden');
+        projectLink.removeAttribute('href');
+    }
 
     modal.classList.remove('hidden');
     modal.setAttribute('aria-hidden', 'false');

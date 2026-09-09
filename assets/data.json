@@ -30,14 +30,16 @@
       "title": "Earthquake Map",
       "category": "web",
       "image": "/assets/images/ews-1.png",
-      "section": "Web App"
+      "section": "Web App",
+      "link": "https://ews-concept.pages.dev"
     },
     {
       "id": 2,
       "title": "Earthquake Station Status",
       "category": "web",
       "image": "/assets/images/ews-2.png",
-      "section": "Web App"
+      "section": "Web App",
+      "link": "https://ews-concept.pages.dev/status-ui"
     },
     {
       "id": 3,
@@ -51,28 +53,32 @@
       "title": "GulungTikar - List of Dead Startups",
       "category": "web",
       "image": "/assets/images/gulungtikar.png",
-      "section": "Web App"
+      "section": "Web App",
+      "link": "https://gulungtikar.my.id"
     },
     {
       "id": 5,
       "title": "VideoBarber - Video Trimming App",
       "category": "web",
       "image": "/assets/images/videobarber.png",
-      "section": "Web App"
+      "section": "Web App",
+      "link": "https://videobarber.vercel.app"
     },
     {
       "id": 6,
       "title": "hashire.my.id - Indonesian Racing Horse Database",
       "category": "web",
       "image": "/assets/images/hashire.png",
-      "section": "Web App"
+      "section": "Web App",
+      "link":"https://hashire.my.id"
     },
     {
       "id": 7,
       "title": "RoastWaifu - Roasting Waifu App with AI",
       "category": "web",
       "image": "/assets/images/roastwaifu.png",
-      "section": "Web App"
+      "section": "Web App",
+      "link": "https://roastwaifu.my.id"
     },
     {
       "id": 8,
@@ -100,7 +106,8 @@
       "title": "EkstrakTex - Texture Extraction & Atlas Compilation Tool",
       "category": "desktop",
       "image": "/assets/images/ekstraktex.webp",
-      "section": "Desktop App"
+      "section": "Desktop App",
+      "link": "https://bagusindrayana.itch.io/ekstraktex"
     }
   ]
 }
