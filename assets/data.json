@@ -94,6 +94,13 @@
       "category": "mobile",
       "image": "/assets/images/floatymo.png",
       "section": "Mobile App"
+    },
+    {
+      "id": 11,
+      "title": "EkstrakTex - Texture Extraction & Atlas Compilation Tool",
+      "category": "desktop",
+      "image": "/assets/images/ekstraktex.webp",
+      "section": "Desktop App"
     }
   ]
 }
